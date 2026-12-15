@@ -1,0 +1,19 @@
+{
+  "name": "車検・整備 顧客管理",
+  "short_name": "車検管理",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fa",
+  "theme_color": "#174f78",
+  "description": "顧客・車両・整備履歴をスマートフォン本体に保存する車検管理アプリ。",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
